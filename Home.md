@@ -1,0 +1,47 @@
+Welcome to the Encounter wiki!
+
+## Current status
+- Game work
+  - Known bugs
+    - [ ] The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
+    - [ ] The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
+  - Scripting
+    - [ ] Finish designing all the puzzles
+    - [ ] Implement the puzzles in script
+  - Audio
+    - Music: 
+      - Music player
+        - [ ] Integrate the Arkos Player into the game
+        - [ ] Validate that we can play sub-tunes from the same file (for the main game)
+    - Music sequences
+      - [ ] Jingle music
+      - [ ] Intro music
+      - [ ] Game music
+      - [ ] Credits music
+    - Sound effects
+      - [ ] Dog barking
+- Localization
+  - Languages
+    - [ ] English
+    - [ ] French
+    - [ ] Others? (Spanish, German, ...)
+  - Format
+    - [ ] Check if all languages can fit on a single floppy
+- Website
+  - [x] Have https://defence-force.org/index.php?page=games&game=encounter up and running
+  - [ ] Create redirect from http://encounter.defence-force.org to https://defence-force.org/index.php?page=games&game=encounter 
+- Physical Release
+    - [ ] Test on 3.5"
+    - [ ] Test on 3"
+    - [ ] Check if the stickers and inlays work or need to be redone
+
+## Game engine workflow
+When the game boots, here is what happens:
+```mermaid
+graph TD;
+    Boot-->Jingle;
+    Jingle-->Intro;
+    Intro-->Game;
+    Game-->Credits;
+    Credits-->Intro;
+```
