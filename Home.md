@@ -1,5 +1,7 @@
 Welcome to the Encounter wiki!
 
+Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists
+
 ## Current status
 - Game work
   - Known bugs
