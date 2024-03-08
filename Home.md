@@ -10,6 +10,11 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
   - Scripting
     - [ ] Finish designing all the puzzles
     - [ ] Implement the puzzles in script
+  - Settings/UI
+    - [ ] Language selection (if multiple languages on the same disk)
+    - [ ] Menu choice to enable/disable sound/music
+    - [ ] Disk check system (validating the floppy is not corrupted)
+      - [ ] Stretch goal -> Implement a disk copy system to allow the disk to be duplicated easily
   - Audio
     - Music: 
       - Music player
