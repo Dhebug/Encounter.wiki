@@ -6,7 +6,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
 - Game work
   - Known bugs
     - [ ] The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
-    - [ ] The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
+    - :white_check_mark: The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
   - Scripting
     - [ ] Finish designing all the puzzles
     - [ ] Implement the puzzles in script
@@ -18,7 +18,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
   - Audio
     - Music: 
       - Music player
-        - [ ] Integrate the Arkos Player into the game
+        - :white_check_mark: Integrate the Arkos Player into the game
         - [ ] Validate that we can play sub-tunes from the same file (for the main game)
     - Music sequences
       - [ ] Jingle music
@@ -29,14 +29,14 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] Dog barking
 - Localization
   - Languages
-    - [ ] English
+    - :white_check_mark: English
     - [ ] French
     - [ ] Others? (Spanish, German, ...)
   - Format
     - [ ] Check if all languages can fit on a single floppy
 - Website
-  - [x] Have https://defence-force.org/index.php?page=games&game=encounter up and running
-  - [ ] Create redirect from http://encounter.defence-force.org to https://defence-force.org/index.php?page=games&game=encounter 
+  - :white_check_mark: Have https://defence-force.org/index.php?page=games&game=encounter up and running
+  - :white_check_mark: Create redirect from http://encounter.defence-force.org to https://defence-force.org/index.php?page=games&game=encounter 
 - Physical Release
     - [ ] Test on 3.5"
     - [ ] Test on 3"
