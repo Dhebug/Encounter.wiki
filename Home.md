@@ -37,7 +37,28 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
 - Website
   - :white_check_mark: Have https://defence-force.org/index.php?page=games&game=encounter up and running
   - :white_check_mark: Create redirect from http://encounter.defence-force.org to https://defence-force.org/index.php?page=games&game=encounter 
-- Physical Release
+- Release Process
+  - Beta Testing
+    - General feeling about how the game feels, if there are things which are not obvious or could be done differently
+    - Actual game testing: Can the game be finished, are there non working options or combinations of actions, crashes, etc...
+    - Compatibility testing: Does it run properly on physical machines using specific configurations:
+      - Computer models:
+        - Oric 1
+        - Oric Atmos
+        - Oric Telestrat
+        - Oric Nova 64
+        - Pravetz 8D
+      - Disk systems:
+        - Microdisc
+        - Cumana
+        - Jasmin
+        - Cumana Reborn
+        - Cumulus
+    - Localization testing: 
+        - How understandable are the texts: Wording, typos, grammatical mistakes...
+        - Appearance issues: Alignement, truncation, and kerning
+        - Untranslated content
+  - Physical Release
     - [ ] Test on 3.5"
     - [ ] Test on 3"
     - [ ] Check if the stickers and inlays work or need to be redone
