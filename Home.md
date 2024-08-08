@@ -7,6 +7,9 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
   - Known bugs
     - :white_check_mark: The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
     - :white_check_mark: The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
+    - [ ] Inspecting the safe after it's blown still show the closed door with the bomb
+    - [ ] The text area is not cleared when removing the black tape from the window
+    - [ ] The inventory refresh should probably be done in a buffer to avoid the flickering
   - Scripting
     - [ ] Finish designing all the puzzles
     - [ ] Implement the puzzles in script
