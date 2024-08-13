@@ -9,7 +9,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
     - :white_check_mark: The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
     - :white_check_mark: The inventory refresh should probably be done in a buffer to avoid the flickering
     - :white_check_mark: The text area is not cleared when removing the black tape from the window
-    - [ ] Inspecting the safe after it's blown still show the closed door with the bomb
+    - :white_check_mark: Inspecting the safe after it's blown still show the closed door with the bomb
     - [ ] The clock wraps around back to 9:59:59 instead of triggering a game over
   - Scripting
     - [ ] Finish designing all the puzzles
