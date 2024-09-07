@@ -4,13 +4,15 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
 
 ## Current status
 - Game work
-  - Known bugs
+  - Known issues
     - :white_check_mark: The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
     - :white_check_mark: The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
     - :white_check_mark: The inventory refresh should probably be done in a buffer to avoid the flickering
     - :white_check_mark: The text area is not cleared when removing the black tape from the window
     - :white_check_mark: Inspecting the safe after it's blown still show the closed door with the bomb
     - [ ] The clock wraps around back to 9:59:59 instead of triggering a game over
+    - [ ] Version 0.3 fails to load the game on OCI 0.1.13/0.1.16 
+    - [ ] Need to be able to skip the splash screen with a keyboard press
   - Scripting
     - [ ] Finish designing all the puzzles
     - [ ] Implement the puzzles in script
