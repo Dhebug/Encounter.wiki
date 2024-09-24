@@ -5,8 +5,8 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
 ## Current status
 - Game work
   - Known issues
-    - :white_check_mark: The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
     - [ ] The clock wraps around back to 9:59:59 instead of triggering a game over
+    - :white_check_mark: The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
     - :white_check_mark: The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
     - :white_check_mark: The inventory refresh should probably be done in a buffer to avoid the flickering
     - :white_check_mark: The text area is not cleared when removing the black tape from the window
@@ -17,10 +17,10 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
     - :white_check_mark: Finish designing all the puzzles
     - :white_check_mark: Implement the puzzles in script
   - Settings/UI
-    - [ ] Language selection (if multiple languages on the same disk)
     - [ ] Menu choice to enable/disable sound/music
     - [ ] Disk check system (validating the floppy is not corrupted)
       - [ ] Stretch goal -> Implement a disk copy system to allow the disk to be duplicated easily
+    - :x: ~~Language selection (if multiple languages on the same disk)~~ Do room on disk, will have one disk per language
   - Audio
     - Music: 
       - Music player
@@ -32,14 +32,33 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] Credits music 0%
       - :white_check_mark: Intro music 100%
     - Sound effects
-      - [ ] Dog barking
+      - [ ] a "beep" for the wrist watch beeping 
+      - [ ] a lound screaming alarm (the mechanical type used in alarms, not electronic sounding alarm clocks style)
+      - [ ] some "acid burning" for when making the hole in the door
+      - [ ] some "pling" sound of a window breaking
+      - [ ] some kind of "crunch" for when putting the rope around the window
+      - [ ] some kind of "scrap" for when collecting the sulphur and saltepetre
+      - [ ] some kind of "plonk plonk" for when using the mortar
+      - [ ] some kind of "swoosh" for when throwing some item
+      - [ ] some kind of "ziiip" for when equiping a protection suit
+      - [ ] sound of a river flowing
+      - [ ] dog barking and growling
+      - [ ] birds chirping
+      - [ ] water dropping from a wet ceiling
+      - [ ] foot steps
+      - [ ] climbing up or down a ladder
+      - [ ] sliding down a rope
+      - [ ] door/cabinet opening
+      - [ ] car trunk/door opening and closing
+      - [ ] book/note/newspaper folding/page turning
+      - [ ] some kind of "Hmmm hmmm" humming sound
 - Localization
   - Languages
     - :white_check_mark: English
     - [ ] French
     - [ ] Others? (Spanish, German, ...)
   - Format
-    - [ ] Check if all languages can fit on a single floppy
+    - :x: ~~Check if all languages can fit on a single floppy~~ Not enough room disk, each language will be on a separate floppy
 - Website
   - :white_check_mark: Have https://defence-force.org/index.php?page=games&game=encounter up and running
   - :white_check_mark: Create redirect from http://encounter.defence-force.org to https://defence-force.org/index.php?page=games&game=encounter 
