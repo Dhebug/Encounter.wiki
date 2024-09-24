@@ -6,6 +6,7 @@ Summary:
 - The game is complete playable from start to end
 - There are a couple issues
 - The lack of sound is deafening!
+- The ending is terrible, need to get something more rewarding
 
 Missing things:
 - Need the version of the jingle music with variation
