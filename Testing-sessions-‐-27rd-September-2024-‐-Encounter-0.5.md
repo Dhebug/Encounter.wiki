@@ -45,9 +45,9 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 12) :grinning: ”Definitely less secure now” is brilliant. Sorry, that’s not a bug either, but it made me giggle :-)
 
-14) ”Some of these fishes are surprinsingly big” <—— ”surprisingly”
+14) :white_check_mark: ”Some of these fishes are surprinsingly big” <—— ”surprisingly”
 
-15) ”A Japanese Zen Garden? In England?” - make ”zen” and ”garden” all lower-case
+15) :white_check_mark: ”A Japanese Zen Garden? In England?” - make ”zen” and ”garden” all lower-case
 
 16) A ”BOOM” message in the double-height font once you leave the room with the lit bomb would be reasonable, even if there’s an EXPLODE sound too.
 
