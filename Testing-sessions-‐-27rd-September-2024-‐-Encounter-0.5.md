@@ -11,8 +11,8 @@ Bugs:
 - The game requires to take the DART but highlights the GUN
 - Searching the thug should trigger him shooting you
 - Can see a darkened window after removing tape
-- Credits: "releaded on tape"
-- Replace "Missing" by "found" in the credits
+- :white_check_mark: Credits: "releaded on tape"
+- Replace "Missing" by "found" or "saved" in the credits photo label if the player won
 
 ***
 
