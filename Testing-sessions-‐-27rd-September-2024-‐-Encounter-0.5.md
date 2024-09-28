@@ -5,7 +5,7 @@ Encounter 0.5 test notes:
 - :white_check_mark: Should stop the counter as soon as the player has won
 - Need the QR code displayed to link to the game
 - :white_check_mark: Directional cross not visible during intro sequence (on the second attempt at least)
-- :white_check_mark: Should get points for catching the dove and for freing it in front of the dog
+- Should get points for catching the dove and for freeing it in front of the dog
 
 Bugs:
 - Should be able to use the net with the dove
@@ -13,7 +13,7 @@ Bugs:
 - Searching the thug should trigger him shooting you
 - :white_check_mark: Can see a darkened window after removing tape
 - :white_check_mark: Credits: "releaded on tape"
-- Replace "Missing" by "found" or "saved" in the credits photo label if the player won
+- :white_check_mark: Replace "Missing" by "found" or "saved" in the credits photo label if the player won
 
 ***
 
