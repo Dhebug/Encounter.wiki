@@ -1,16 +1,16 @@
 Encounter 0.5 test notes:
+- Need the QR code displayed to link to the game
 - :clock1: It does not look like the time passes fast enough
   - Actually I only had 0:37:34 remaining at the end of the game, knowing the entire game, so probably good enough.
 - :white_check_mark: I got the "need to remove the suit" message despite the suit having been used already with the acid
 - :white_check_mark: Should stop the counter as soon as the player has won
-- Need the QR code displayed to link to the game
 - :white_check_mark: Directional cross not visible during intro sequence (on the second attempt at least)
 - Should get points for catching the dove and for freeing it in front of the dog
 
 Bugs:
 - Should be able to use the net with the dove
 - :white_check_mark: The game requires to take the DART but highlights the GUN
-- Searching the thug should trigger him shooting you
+- :white_check_mark: Searching the thug should trigger him shooting you
 - :white_check_mark: Can see a darkened window after removing tape
 - :white_check_mark: Credits: "releaded on tape"
 - :white_check_mark: Replace "Missing" by "found" or "saved" in the credits photo label if the player won
