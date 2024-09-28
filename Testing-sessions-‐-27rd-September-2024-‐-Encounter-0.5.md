@@ -21,11 +21,11 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 1) It’s a shame the digital watch shows 0:59:59 at the start of the game, a delta between that image and one with 1:59:59 would be REALLY tiny.
 
-2) when having stabbed the thug on the bed; ”Let’s call that a ’collateral damage’” - remove the word ”a”
+2) :white_check_mark: when having stabbed the thug on the bed; ”Let’s call that a ’collateral damage’” - remove the word ”a”
 
-3) when knifing the dog, same issue as above, but also missing the double quote before the word ”collateral”
+3) :white_check_mark: when knifing the dog, same issue as above, but also missing the double quote before the word ”collateral”
 
-4) ”Either they love dark or they forgot to pay the bill”: ”they love THE dark”, also I get why the textboxes are dark, but it looks strange that the box with ”bill” is negative - it caused me to have to rewind twice, because I simply didn’t think of that box as part of the same message. So I suggest making the last box white-on-black too.
+4) :white_check_mark: ”Either they love dark or they forgot to pay the bill”: ”they love THE dark”, also I get why the textboxes are dark, but it looks strange that the box with ”bill” is negative - it caused me to have to rewind twice, because I simply didn’t think of that box as part of the same message. So I suggest making the last box white-on-black too.
 
 5) Even after removing the stuff from the window in the basement, the info text says the window is covered
 
@@ -33,11 +33,11 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 6) ”ask the key to your mum” is awkward, I’d go with ”ask mum for the key”.
 
-7) ”need to safely ignite it tho”, change to ”need to ignite it safely tho”
+7) :white_check_mark: ”need to safely ignite it tho”, change to ”need to ignite it safely tho”
 
 8) ”could go thru a ship hull” change to ”could go thru the hull of a ship” or maybe ”could go thru a ship’s hull”
 
-9) ”Is that Steel behind the Curtain?”, looks wrong in english, remove upper-case letters from ”steel” and ”curtain”. Actually, I just saw the same thing with ”Collateral Damage”; make those words lower-case too.
+9) :white_check_mark: ”Is that Steel behind the Curtain?”, looks wrong in english, remove upper-case letters from ”steel” and ”curtain”. Actually, I just saw the same thing with ”Collateral Damage”; make those words lower-case too.
 
 10) I LOVE these double-height font info screens, I can’t remember seeing anything like that in other adventures, it’s such a good idea! So this is not a bug 😊
 
