@@ -37,7 +37,7 @@ Needed Sounds:
 - sound of a river flowing
 - dog barking and growling
 - birds chirping
-- water dropping from a wet ceiling
+- :white_check_mark: water dropping from a wet ceiling
 - foot steps
 - climbing up or down a ladder
 - sliding down a rope
