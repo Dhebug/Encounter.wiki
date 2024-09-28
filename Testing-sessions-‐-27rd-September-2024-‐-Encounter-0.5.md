@@ -5,7 +5,7 @@ Encounter 0.5 test notes:
 - :white_check_mark: Should stop the counter as soon as the player has won
 - Need the QR code displayed to link to the game
 - :white_check_mark: Directional cross not visible during intro sequence (on the second attempt at least)
-- Should get points for catching the dove and for freing it in front of the dog
+- :white_check_mark: Should get points for catching the dove and for freing it in front of the dog
 
 Bugs:
 - Should be able to use the net with the dove
