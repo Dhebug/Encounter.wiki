@@ -20,7 +20,7 @@ Bugs:
 Additional comments from Per based on the video play-through of the game:
 I’ll leave some bug reports here; I’m in bed, and this video isn’t going to be spread anyway :-)
 
-1) It’s a shame the digital watch shows 0:59:59 at the start of the game, a delta between that image and one with 1:59:59 would be REALLY tiny.
+1) :white_check_mark: It’s a shame the digital watch shows 0:59:59 at the start of the game, a delta between that image and one with 1:59:59 would be REALLY tiny.
 
 2) :white_check_mark: when having stabbed the thug on the bed; ”Let’s call that a ’collateral damage’” - remove the word ”a”
 
