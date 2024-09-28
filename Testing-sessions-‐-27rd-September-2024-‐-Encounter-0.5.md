@@ -9,7 +9,7 @@ Encounter 0.5 test notes:
 
 Bugs:
 - Should be able to use the net with the dove
-- The game requires to take the DART but highlights the GUN
+- :white_check_mark: The game requires to take the DART but highlights the GUN
 - Searching the thug should trigger him shooting you
 - Can see a darkened window after removing tape
 - :white_check_mark: Credits: "releaded on tape"
