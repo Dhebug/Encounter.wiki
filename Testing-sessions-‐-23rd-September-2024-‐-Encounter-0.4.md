@@ -1,7 +1,3 @@
-# Testing sessions
-
-## 23rd September 2024 - Encounter 0.4 test notes:
-
 Summary:
 - The game is complete playable from start to end
 - There are a couple issues
