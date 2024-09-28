@@ -2,7 +2,7 @@ Encounter 0.5 test notes:
 - :clock1: It does not look like the time passes fast enough
   - Actually I only had 0:37:34 remaining at the end of the game, knowing the entire game, so probably good enough.
 - :white_check_mark: I got the "need to remove the suit" message despite the suit having been used already with the acid
-- Should stop the counter as soon as the player has won
+- :white_check_mark: Should stop the counter as soon as the player has won
 - Need the QR code displayed to link to the game
 - :white_check_mark: Directional cross not visible during intro sequence (on the second attempt at least)
 - Should get points for catching the dove and for freing it in front of the dog
