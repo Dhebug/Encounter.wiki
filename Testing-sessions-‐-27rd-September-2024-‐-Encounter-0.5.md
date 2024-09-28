@@ -11,7 +11,7 @@ Bugs:
 - Should be able to use the net with the dove
 - :white_check_mark: The game requires to take the DART but highlights the GUN
 - Searching the thug should trigger him shooting you
-- Can see a darkened window after removing tape
+- :white_check_mark: Can see a darkened window after removing tape
 - :white_check_mark: Credits: "releaded on tape"
 - Replace "Missing" by "found" or "saved" in the credits photo label if the player won
 
@@ -28,7 +28,7 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 4) :white_check_mark: ”Either they love dark or they forgot to pay the bill”: ”they love THE dark”, also I get why the textboxes are dark, but it looks strange that the box with ”bill” is negative - it caused me to have to rewind twice, because I simply didn’t think of that box as part of the same message. So I suggest making the last box white-on-black too.
 
-5) Even after removing the stuff from the window in the basement, the info text says the window is covered
+5) :white_check_mark: Even after removing the stuff from the window in the basement, the info text says the window is covered
 
 (Yes, I’m sure you are well aware of most of these, but just in case)
 
