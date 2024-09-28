@@ -6,7 +6,7 @@ Summary:
 
 Missing things:
 - Need the version of the jingle music with variation
-- The watch should show 1:59:59 not 0:59:59
+- :white_check_mark: The watch should show 1:59:59 not 0:59:59
 - The inventory list should print some kind of +1/+2/+3 when we have more than 8 items
 - Need to draw the rope hanging from the window ouside the tiled patio
 
@@ -25,7 +25,7 @@ Easter eggs:
 - Need to get a reference to Egon somewhere (bowler hat in the safe?)
 
 Needed Sounds:
-- a "beep" for the wrist watch beeping 
+- :white_check_mark: a "beep" for the wrist watch beeping 
 - a lound screaming alarm (the mechanical type used in alarms, not electronic sounding alarm clocks style)
 - some "acid burning" for when making the hole in the door
 - some "pling" sound of a window breaking
