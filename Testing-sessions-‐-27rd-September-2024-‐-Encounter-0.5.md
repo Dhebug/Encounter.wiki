@@ -31,7 +31,7 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 (Yes, I’m sure you are well aware of most of these, but just in case)
 
-6) ”ask the key to your mum” is awkward, I’d go with ”ask mum for the key”.
+6) :white_check_mark: ”ask the key to your mum” is awkward, I’d go with ”ask mum for the key”.
 
 7) :white_check_mark: ”need to safely ignite it tho”, change to ”need to ignite it safely tho”
 
