@@ -39,7 +39,7 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 9) :white_check_mark: ”Is that Steel behind the Curtain?”, looks wrong in english, remove upper-case letters from ”steel” and ”curtain”. Actually, I just saw the same thing with ”Collateral Damage”; make those words lower-case too.
 
-10) I LOVE these double-height font info screens, I can’t remember seeing anything like that in other adventures, it’s such a good idea! So this is not a bug 😊
+10) :relieved: I LOVE these double-height font info screens, I can’t remember seeing anything like that in other adventures, it’s such a good idea! So this is not a bug 😊
 
 11) :white_check_mark: One you put on the PRO-TEC gear (great name!), there’s a comment saying ”it’s kind of oppressing”. I think I see what you’re aiming for, but ”Feeling of claustrophobia” is clearer, I think - assuming I understand your intentions correctly!
 
