@@ -15,11 +15,11 @@ Score:
 
 End sequence:
 - Need some proper tada, with message, nice logo, etc...
-- In addition to the "New Highscore" the game should also acknowledge the victory and incite replaying 
+- :white_check_mark: In addition to the "New Highscore" the game should also acknowledge the victory and incite replaying 
 
 Bugs:
-- When doing "use cue" through the hole before the girl is freed, she appears as freed through the hole
-- I got the "Opened the cabinet" achievement despite not having open a cabinet
+- :white_check_mark: When doing "use cue" through the hole before the girl is freed, she appears as freed through the hole
+- :white_check_mark: I got the "Opened the cabinet" achievement despite not having open a cabinet
 
 Easter eggs:
 - Need to get a reference to Egon somewhere (bowler hat in the safe?)
