@@ -8,7 +8,7 @@ Encounter 0.5 test notes:
 - Should get points for catching the dove and for freeing it in front of the dog
 
 Bugs:
-- Should be able to use the net with the dove
+- :white_check_mark: Should be able to use the net with the dove
 - :white_check_mark: The game requires to take the DART but highlights the GUN
 - :white_check_mark: Searching the thug should trigger him shooting you
 - :white_check_mark: Can see a darkened window after removing tape
