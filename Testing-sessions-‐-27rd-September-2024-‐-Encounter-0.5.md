@@ -5,7 +5,7 @@ Encounter 0.5 test notes:
 - :white_check_mark: I got the "need to remove the suit" message despite the suit having been used already with the acid
 - :white_check_mark: Should stop the counter as soon as the player has won
 - :white_check_mark: Directional cross not visible during intro sequence (on the second attempt at least)
-- Should get points for catching the dove and for freeing it in front of the dog
+- :white_check_mark: Should get points for catching the dove and for freeing it in front of the dog
 
 Bugs:
 - :white_check_mark: Should be able to use the net with the dove
