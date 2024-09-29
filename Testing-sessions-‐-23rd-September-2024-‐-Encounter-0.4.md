@@ -36,7 +36,7 @@ Needed Sounds:
 - some kind of "ziiip" for when equiping a protection suit
 - sound of a river flowing
 - dog barking and growling
-- birds chirping
+- :white_check_mark: birds chirping
 - :white_check_mark: water dropping from a wet ceiling
 - foot steps
 - climbing up or down a ladder
