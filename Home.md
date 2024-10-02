@@ -3,6 +3,16 @@ Welcome to the Encounter wiki!
 Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists
 
 ## Current status
+- Splash/Jingle Section
+  - [ ] Need a different pattern for the second half of the music when the Defence Force logo appears
+- Game Intro
+  - [ ] Move the achievement list before the typewriter sequence
+- Game Outro
+  - [ ] Show the list of unlocked achievements and the percentage unlocked
+  - [ ] Move the final score to the center line where the original score was displayed
+- Loading screens
+  - [ ] Show the tip of the day (save the number of launches to select the right tip so it's not always the same)
+  - [ ] Possibly show a QR codes to the web page
 - Game work
   - Known issues
     - [ ] The clock wraps around back to 9:59:59 instead of triggering a game over
