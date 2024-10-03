@@ -43,9 +43,9 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] Credits music 0%
       - :white_check_mark: Intro music 100%
     - Sound effects
-      - [ ] a "beep" for the wrist watch beeping 
+      - :white_check_mark: a "beep" for the wrist watch beeping 
       - [ ] a lound screaming alarm (the mechanical type used in alarms, not electronic sounding alarm clocks style)
-      - [ ] some "acid burning" for when making the hole in the door
+      - :white_check_mark: some "acid burning" for when making the hole in the door
       - [ ] some "pling" sound of a window breaking
       - [ ] some kind of "crunch" for when putting the rope around the window
       - [ ] some kind of "scrap" for when collecting the sulphur and saltepetre
@@ -54,8 +54,8 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] some kind of "ziiip" for when equiping a protection suit
       - [ ] sound of a river flowing
       - [ ] dog barking and growling
-      - [ ] birds chirping
-      - [ ] water dropping from a wet ceiling
+      - :white_check_mark: birds chirping
+      - :white_check_mark: water dropping from a wet ceiling
       - [ ] foot steps
       - [ ] climbing up or down a ladder
       - [ ] sliding down a rope
