@@ -15,7 +15,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
   - [ ] Possibly show a QR codes to the web page
 - Game work
   - Known issues
-    - [ ] The clock wraps around back to 9:59:59 instead of triggering a game over
+    - [ ] On the half way warning, the clock goes back to 1:59:59 instead of 0:59:59
     - :white_check_mark: The text input does not properly reset when an error is detected (cursor does not go back to start and the old text is not erased)
     - :white_check_mark: The scripting conditional jumps seem to have been broken at some point, so the dog and thug don't work properly
     - :white_check_mark: The inventory refresh should probably be done in a buffer to avoid the flickering
@@ -46,6 +46,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - :white_check_mark: a "beep" for the wrist watch beeping 
       - [ ] a lound screaming alarm (the mechanical type used in alarms, not electronic sounding alarm clocks style)
       - :white_check_mark: some "acid burning" for when making the hole in the door
+      - :white_check_mark: 'shhhhh' sound effect for the fuse burning
       - [ ] some "pling" sound of a window breaking
       - [ ] some kind of "crunch" for when putting the rope around the window
       - [ ] some kind of "scrap" for when collecting the sulphur and saltepetre
