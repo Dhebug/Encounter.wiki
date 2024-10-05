@@ -52,7 +52,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] some kind of "scrap" for when collecting the sulphur and saltepetre
       - [ ] some kind of "plonk plonk" for when using the mortar
       - [ ] some kind of "swoosh" for when throwing some item
-      - [ ] some kind of "ziiip" for when equiping a protection suit
+      - :white_check_mark: some kind of "ziiip" for when equiping a protection suit (note: Could be better...)
       - [ ] sound of a river flowing
       - [ ] dog barking and growling
       - :white_check_mark: birds chirping
