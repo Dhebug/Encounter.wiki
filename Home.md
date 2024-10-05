@@ -27,7 +27,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
     - :white_check_mark: Finish designing all the puzzles
     - :white_check_mark: Implement the puzzles in script
   - Settings/UI
-    - [ ] Add a PAUSE option, since the game is realtime, with a few points removed from score each time paused is called. (more each time)
+    - :white_check_mark: Add a PAUSE option, since the game is realtime, with a few points removed from score each time paused is called. (more each time)
     - [ ] Menu choice to enable/disable sound/music
     - [ ] Disk check system (validating the floppy is not corrupted)
       :x: ~~Stretch goal -> Implement a disk copy system to allow the disk to be duplicated easily~~ No room on disk, but external tool is doable
