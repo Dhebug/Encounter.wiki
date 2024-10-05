@@ -8,10 +8,10 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
 - Game Intro
   - :white_check_mark: Move the achievement list before the typewriter sequence
 - Game Outro
-  - [ ] Show the list of unlocked achievements and the percentage unlocked
+  - :white_check_mark: Show the list of unlocked achievements and the percentage unlocked
   - :white_check_mark: Move the final score to the center line where the original score was displayed
 - Loading screens
-  - [ ] Show the tip of the day (save the number of launches to select the right tip so it's not always the same)
+  - :white_check_mark: Show the tip of the day (save the number of launches to select the right tip so it's not always the same)
   - [ ] Possibly show a QR codes to the web page
 - Game work
   - Known issues
