@@ -30,8 +30,8 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
     - [ ] Add a PAUSE option, since the game is realtime, with a few points removed from score each time paused is called. (more each time)
     - [ ] Menu choice to enable/disable sound/music
     - [ ] Disk check system (validating the floppy is not corrupted)
-      - [ ] Stretch goal -> Implement a disk copy system to allow the disk to be duplicated easily
-    - :x: ~~Language selection (if multiple languages on the same disk)~~ Do room on disk, will have one disk per language
+      :x: ~~Stretch goal -> Implement a disk copy system to allow the disk to be duplicated easily~~ No room on disk, but external tool is doable
+    - :x: ~~Language selection (if multiple languages on the same disk)~~ No room on disk, will have one disk per language
   - Audio
     - Music: 
       - Music player
@@ -39,8 +39,8 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
         - [ ] Validate that we can play sub-tunes from the same file (for the main game)
     - Music sequences
       - [ ] Jingle music 50%
-      - [ ] Game music 0%
-      - [ ] Credits music 0%
+      - :white_check_mark: Game music 90% (probably possible to add some here and there, but will depend of the remaining disk space)
+      - :white_check_mark: Credits music 100% (technically reused the typewriter music, but that actually works ok)
       - :white_check_mark: Intro music 100%
     - Sound effects
       - :white_check_mark: a "beep" for the wrist watch beeping 
