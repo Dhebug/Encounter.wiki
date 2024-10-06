@@ -4,7 +4,7 @@ Main score:
 - 0:25:08 with 7808 points - 30/48 unlocked 62% achievements
 
 Bugs:
-- MHFF speech half covered by the knife in the hole
+- :white_check_mark: MHFF speech half covered by the knife in the hole
 - :white_check_mark: Typing a message too long overwrites the inventory
 - :white_check_mark: The dove fly away = text overlaps at the bottom
 - :white_check_mark: no tada/success  on the home made gun powder
