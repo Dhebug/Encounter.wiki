@@ -50,7 +50,7 @@ I’ll leave some bug reports here; I’m in bed, and this video isn’t going t
 
 15) :white_check_mark: ”A Japanese Zen Garden? In England?” - make ”zen” and ”garden” all lower-case
 
-16) A ”BOOM” message in the double-height font once you leave the room with the lit bomb would be reasonable, even if there’s an EXPLODE sound too.
+16) :white_check_mark: A ”BOOM” message in the double-height font once you leave the room with the lit bomb would be reasonable, even if there’s an EXPLODE sound too.
 
 I would be very surprised if anyone managed to finish this game in under an hour the first time they played it! And I think that’s just about perfect. Not all games have to be 110-hour extravaganzas (looking at you, Final Fantasy VII!)
 
