@@ -32,7 +32,7 @@ Needed Sounds:
 - some kind of "crunch" for when putting the rope around the window
 - some kind of "scrap" for when collecting the sulphur and saltepetre
 - some kind of "plonk plonk" for when using the mortar
-- some kind of "swoosh" for when throwing some item
+- :white_check_mark: some kind of "swoosh" for when throwing some item
 - :white_check_mark: some kind of "ziiip" for when equiping a protection suit
 - sound of a river flowing
 - dog barking and growling
