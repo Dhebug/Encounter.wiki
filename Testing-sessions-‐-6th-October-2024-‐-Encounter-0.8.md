@@ -11,6 +11,6 @@ Bugs:
 - :white_check_mark: Thanks you... I'll follow you triggers the direction breaking! (purely visual)
 
 Things to add:
-- Achievements: Make them go faster, possibly go faster over time  
+- :white_check_mark: Achievements: Make them go faster, possibly go faster over time  
 - Need smoke clouds behind the car when ending
 - Need the bomb animation
