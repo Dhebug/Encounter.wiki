@@ -4,7 +4,7 @@ Main score:
 - 0:25:08 with 7808 points - 30/48 unlocked 62% achievements
 
 Bugs:
-- The dove fly away = text overlaps at the bottom
+- :white_check_mark: The dove fly away = text overlaps at the bottom
 - no tada/success  on the home made gun powder
 - MHFF speech half covered by the knife in the hole
 - Thanks you... I'll follow you triggers the direction breaking! (purely visual)
