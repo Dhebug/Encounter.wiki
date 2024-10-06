@@ -11,10 +11,10 @@ Missing things:
 - Need to draw the rope hanging from the window ouside the tiled patio
 
 Score:
-- Need to add score values on each important action
+- :white_check_mark: Need to add score values on each important action
 
 End sequence:
-- Need some proper tada, with message, nice logo, etc...
+- :white_check_mark: Need some proper tada, with message, nice logo, etc...
 - :white_check_mark: In addition to the "New Highscore" the game should also acknowledge the victory and incite replaying 
 
 Bugs:
@@ -27,13 +27,13 @@ Easter eggs:
 Needed Sounds:
 - :white_check_mark: a "beep" for the wrist watch beeping 
 - a lound screaming alarm (the mechanical type used in alarms, not electronic sounding alarm clocks style)
-- some "acid burning" for when making the hole in the door
-- some "pling" sound of a window breaking
+- :white_check_mark: some "acid burning" for when making the hole in the door
+- :white_check_mark: some "pling" sound of a window breaking
 - some kind of "crunch" for when putting the rope around the window
 - some kind of "scrap" for when collecting the sulphur and saltepetre
 - some kind of "plonk plonk" for when using the mortar
 - some kind of "swoosh" for when throwing some item
-- some kind of "ziiip" for when equiping a protection suit
+- :white_check_mark: some kind of "ziiip" for when equiping a protection suit
 - sound of a river flowing
 - dog barking and growling
 - :white_check_mark: birds chirping
