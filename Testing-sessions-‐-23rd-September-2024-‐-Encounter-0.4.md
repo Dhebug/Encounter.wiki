@@ -40,7 +40,7 @@ Needed Sounds:
 - :white_check_mark: water dropping from a wet ceiling
 - foot steps
 - climbing up or down a ladder
-- sliding down a rope
+- :white_check_mark: sliding down a rope
 - door/cabinet opening
 - car trunk/door opening and closing
 - book/note/newspaper folding/page turning
