@@ -5,7 +5,7 @@ Main score:
 
 Bugs:
 - MHFF speech half covered by the knife in the hole
-- Typing a message too long overwrites the inventory
+- :white_check_mark: Typing a message too long overwrites the inventory
 - :white_check_mark: The dove fly away = text overlaps at the bottom
 - :white_check_mark: no tada/success  on the home made gun powder
 - :white_check_mark: Thanks you... I'll follow you triggers the direction breaking! (purely visual)
