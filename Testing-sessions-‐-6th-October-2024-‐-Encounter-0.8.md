@@ -13,4 +13,4 @@ Bugs:
 Things to add:
 - :white_check_mark: Achievements: Make them go faster, possibly go faster over time  
 - Need smoke clouds behind the car when ending
-- Need the bomb animation
+- :white_check_mark: Need the bomb animation
