@@ -4,7 +4,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
 
 ## Current status
 - Splash/Jingle Section
-  - [ ] Need a different pattern for the second half of the music when the Defence Force logo appears
+  - :x: ~~Need a different pattern for the second half of the music when the Defence Force logo appears~~ Good enough as it is now
 - Game Intro
   - :white_check_mark: Move the achievement list before the typewriter sequence
 - Game Outro
@@ -12,7 +12,7 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
   - :white_check_mark: Move the final score to the center line where the original score was displayed
 - Loading screens
   - :white_check_mark: Show the tip of the day (save the number of launches to select the right tip so it's not always the same)
-  - [ ] Possibly show a QR codes to the web page
+  - :x: ~~Possibly show a QR codes to the web page~~ Not enough memory or disk space
 - Game work
   - Known issues
     - :white_check_mark: On the half way warning, the clock goes back to 1:59:59 instead of 0:59:59
@@ -29,18 +29,18 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
   - Settings/UI
     - :white_check_mark: Add a PAUSE option, since the game is realtime, with a few points removed from score each time paused is called. (more each time)
       - Note: Not everybody is fan of the negative points on pause, need to check if that's a problem or not.
-    - [ ] Menu choice to enable/disable sound/music
-    - [ ] Disk check system (validating the floppy is not corrupted)
+    - :white_check_mark: Menu choice to enable/disable sound/music
+    - :x: ~~Disk check system (validating the floppy is not corrupted)~~ No time or room for that
       :x: ~~Stretch goal -> Implement a disk copy system to allow the disk to be duplicated easily~~ No room on disk, but external tool is doable
     - :x: ~~Language selection (if multiple languages on the same disk)~~ No room on disk, will have one disk per language
   - Audio
     - Music: 
       - Music player
         - :white_check_mark: Integrate the Arkos Player into the game
-        - [ ] Validate that we can play sub-tunes from the same file (for the main game)
+        - :x: ~~Validate that we can play sub-tunes from the same file (for the main game)~~ Each tune is in a separate file
     - Music sequences
-      - [ ] Jingle music 50%
-      - :white_check_mark: Game music 90% (probably possible to add some here and there, but will depend of the remaining disk space)
+      - :white_check_mark: Jingle music 100%
+      - :white_check_mark: Game music 100% (probably possible to add some here and there, but will depend of the remaining disk space)
       - :white_check_mark: Credits music 100% (technically reused the typewriter music, but that actually works ok)
       - :white_check_mark: Intro music 100%
     - Sound effects
@@ -48,11 +48,11 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] a lound screaming alarm (the mechanical type used in alarms, not electronic sounding alarm clocks style)
       - :white_check_mark: some "acid burning" for when making the hole in the door
       - :white_check_mark: 'shhhhh' sound effect for the fuse burning
-      - [ ] some "pling" sound of a window breaking
+      - :white_check_mark: some "pling" sound of a window breaking
       - [ ] some kind of "crunch" for when putting the rope around the window
       - [ ] some kind of "scrap" for when collecting the sulphur and saltepetre
       - [ ] some kind of "plonk plonk" for when using the mortar
-      - [ ] some kind of "swoosh" for when throwing some item
+      - :white_check_mark: some kind of "swoosh" for when throwing some item
       - :white_check_mark: some kind of "ziiip" for when equiping a protection suit (note: Could be better...)
       - [ ] sound of a river flowing
       - [ ] dog barking and growling
@@ -61,14 +61,14 @@ Note: Wiki syntax is on https://docs.github.com/en/get-started/writing-on-github
       - [ ] foot steps
       - [ ] climbing up or down a ladder
       - :white_check_mark: sliding down a rope
-      - [ ] door/cabinet opening
-      - [ ] car trunk/door opening and closing
+      - :white_check_mark: door/cabinet opening
+      - :white_check_mark: car trunk/door opening and closing
       - [ ] book/note/newspaper folding/page turning
       - [ ] some kind of "Hmmm hmmm" humming sound
 - Localization
   - Languages
     - :white_check_mark: English
-    - [ ] French
+    - :white_check_mark: French
     - [ ] Others? (Spanish, German, ...)
   - Format
     - :x: ~~Check if all languages can fit on a single floppy~~ Not enough room disk, each language will be on a separate floppy
